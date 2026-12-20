@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- 只在除錯版：從電腦用 adb 測 ML Kit 翻譯，見 tools/mlkit.sh -->
+        <activity
+            android:name=".MlKitTestActivity"
+            android:exported="true" />
+        <activity
+            android:name=".SystemTranslateTestActivity"
+            android:exported="true" />
+    </application>
+</manifest>

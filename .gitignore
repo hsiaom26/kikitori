@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+.DS_Store
+bin/
+
+# 只留在本機：筆記、交接文件、測試紀錄
+/local/
